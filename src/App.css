@@ -15,12 +15,14 @@
 .configurator {
   position: fixed;
   right: 24px;
-  bottom: 25vh;
+  top: 80px;
+  bottom: 24px;
   width: 360px;
   padding: 24px;
   display: flex;
   flex-direction: column;
   gap: 16px;
+  overflow-y: auto;
 }
 
 .configurator__section__title {

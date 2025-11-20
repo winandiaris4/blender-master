@@ -16,9 +16,34 @@ const ExperienceDiningChair = () => {
         polar={[-0.2, Math.PI / 4]}
         rotation={[Math.PI / 8, Math.PI / 4, 0]}
       >
-        <Stage intensity={0} environment="city">
+        {/* <Stage intensity={0} environment="city"> */}
           <DiningChair />
-        </Stage>
+          {/* 1. Key Light */}
+        <spotLight
+          castShadow
+          position={[5, 5, 5]}
+          intensity={0.7}
+          color="#ffffff"
+        />
+
+        {/* 2. Fill Light */}
+        <spotLight
+          position={[-5, 5, 5]}
+          intensity={0.7}
+          color="#ffffff"
+        />
+
+        {/* 3. Front Light / Rim Light */}
+        <spotLight
+          castShadow
+          position={[0, 5, -5]}
+          intensity={0.7}
+          color="#ffffff"
+        />
+
+        {/* Optional: Ambient light for base illumination */}
+        <ambientLight intensity={0.2} />
+        {/* </Stage> */}
         <mesh rotation={[-Math.PI / 2, 0, 0]} position-y={-1}>
 
           <MeshReflectorMaterial
