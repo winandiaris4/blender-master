@@ -53,7 +53,7 @@ const ProductPage = () => {
       <button style={buttonStyle} onClick={toggleUi}>
         {uiVisible ? "Hide UI" : "Show UI"}
       </button>
-      <Canvas dpr={[1, 2]} camera={{ fov: 50 }}>
+      <Canvas shadows dpr={[1, 2]} camera={{ fov: 60, position: [1, 0.5, 0] }}>
         <ModelViewer />
       </Canvas>
       <DynamicConfigurator />

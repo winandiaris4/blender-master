@@ -2,13 +2,15 @@ export const finishColors = [
   {
     name: "Natural",
     color: "#c0a076",
-    mapUrl: "/models/VENTO-DC/texture/finish.jpg",
+    mapUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/VENTO-DC/texture/finish.jpg",
     normalMapUrl: null,
   },
   {
     name: "Weathered",
     color: "#b2a59c",
-    mapUrl: "/models/VENTO-DC/texture/finish.jpg",
+    mapUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/VENTO-DC/texture/finish.jpg",
     normalMapUrl: null,
   },
 ];
@@ -18,55 +20,104 @@ export const cushionColors = [
     name: "green",
     color: "#83a6a0",
     mapUrl: null,
-    normalMapUrl: "/models/VENTO-DC/texture/normal.jpg",
+    normalMapUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/VENTO-DC/texture/normal.jpg",
   },
   {
     name: "blue",
     color: "#437282",
     mapUrl: null,
-    normalMapUrl: "/models/VENTO-DC/texture/normal.jpg",
+    normalMapUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/VENTO-DC/texture/normal.jpg",
   },
   {
     name: "grey",
     color: "#59555b",
     mapUrl: null,
-    normalMapUrl: "/models/VENTO-DC/texture/normal.jpg",
+    normalMapUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/VENTO-DC/texture/normal.jpg",
   },
   {
     name: "black",
     color: "#222222",
     mapUrl: null,
-    normalMapUrl: "/models/VENTO-DC/texture/normal.jpg",
+    normalMapUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/VENTO-DC/texture/normal.jpg",
   },
   {
     name: "white",
     color: "#ececec",
     mapUrl: null,
-    normalMapUrl: "/models/VENTO-DC/texture/normal.jpg",
+    normalMapUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/VENTO-DC/texture/normal.jpg",
   },
 ];
 
 export const environments = [
-  // { name: 'Studio', url: '/hdri/studio/studio_small_03_4k.hdr' },
-  { name: 'Indoor-night-hall', url: '/hdri/indoor/school_hall_4k.hdr' },
-  { name: 'Indoor-night-studio', url: '/hdri/indoor/christmas_photo_studio_04_4k.hdr' },
-  { name: 'Indoor-night-Fireplace', url: '/hdri/night/fireplace_4k.hdr' },
-  { name: 'Indoor-day-studio', url: '/hdri/indoor/blue_photo_studio_4k.hdr' },
-  { name: 'Indoor-day-bedroom', url: '/hdri/indoor/lythwood_room_4k.hdr' },
-  { name: 'Indoor-day-room', url: '/hdri/indoor/unfinished_office_4k.hdr' },
-  { name: 'Outdoor-day-Park', url: '/hdri/outdoor/charolettenbrunn_park_4k.hdr' },
-  { name: 'Outdoor-day-Sunrise', url: '/hdri/sunrise-sunset/klippad_sunrise_2_4k.hdr' },
-  { name: 'Outdoor-day-Sunset', url: '/hdri/sunrise-sunset/rogland_sunset_4k.hdr' },
-  { name: 'Outdoor-day-Overcast', url: '/hdri/outdoor/pond_bridge_night_4k.hdr' },
-  { name: 'Outdoor-night-rathaus', url: '/hdri/outdoor/rathaus_4k.hdr' },
-  { name: 'Semi In/Out-day-Urban', url: '/hdri/urban/boma_4k.hdr' },
+  {
+    name: "Indoor-night-hall",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/indoor/school_hall_4k.hdr",
+  },
+  {
+    name: "Indoor-night-studio",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/indoor/christmas_photo_studio_04_4k.hdr",
+  },
+  {
+    name: "Indoor-night-Fireplace",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/night/fireplace_4k.hdr",
+  },
+  {
+    name: "Indoor-day-studio",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/indoor/blue_photo_studio_4k.hdr",
+  },
+  {
+    name: "Indoor-day-studio2",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/studio/studio_small_09_4k.hdr",
+  },
+  {
+    name: "Indoor-day-bedroom",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/indoor/lythwood_room_4k.hdr",
+  },
+  {
+    name: "Indoor-day-room",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/indoor/unfinished_office_4k.hdr",
+  },
+  {
+    name: "Outdoor-day-Park",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/outdoor/charolettenbrunn_park_4k.hdr",
+  },
+  {
+    name: "Outdoor-day-Sunrise",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/sunrise-sunset/klippad_sunrise_2_4k.hdr",
+  },
+  {
+    name: "Outdoor-day-Sunset",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/sunrise-sunset/rogland_sunset_4k.hdr",
+  },
+  {
+    name: "Outdoor-day-Overcast",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/outdoor/pond_bridge_night_4k.hdr",
+  },
+  {
+    name: "Outdoor-day-Sky",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/sunrise-sunset/industrial_sunset_02_puresky_4k.hdr",
+  },
+  {
+    name: "Outdoor-night-rathaus",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/outdoor/rathaus_4k.hdr",
+  },
+  {
+    name: "Semi In/Out-day-Urban",
+    url: "https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/urban/boma_4k.hdr",
+  },
 ];
 
 export const products = [
   {
     id: "vento-dining-chair",
     name: "Vento Dining Chair",
-    modelUrl: "/models/VENTO-DC/VENTO-DC.gltf",
+    modelUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/VENTO-DC/VENTO-DC.gltf",
     meshMapping: {
       finish: [{ name: "object7" }],
       cushion: [
@@ -89,7 +140,8 @@ export const products = [
   {
     id: "brie-sectional",
     name: "Brie Sectional",
-    modelUrl: "/models/BRIE-SEC-01/BRIE-SEC-01.gltf",
+    modelUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/BRIE-SEC-01/BRIE-SEC-01.gltf",
     meshMapping: {
       finish: [
         {
@@ -127,7 +179,8 @@ export const products = [
   {
     id: "artisan-dining-chair",
     name: "Artisan Dining Chair",
-    modelUrl: "/models/ART-DC/ARTISAN_Dining Chair.gltf",
+    modelUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/ART-DC/ARTISAN_Dining%20Chair.gltf",
     meshMapping: {
       pillow: [{ name: "KARA_Dining_Chair_Pillow" }],
       rope: [{ name: "KARA_Dining_Chair_Rope" }],
@@ -140,7 +193,8 @@ export const products = [
         property: "pillow",
         options: cushionColors.map((c) => ({
           ...c,
-          normalMapUrl: "/models/ART-DC/textures/Image_3.jpg",
+          normalMapUrl:
+            "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/ART-DC/textures/Image_3.jpg",
         })),
       },
       {
@@ -150,14 +204,18 @@ export const products = [
           {
             name: "Light Rope",
             color: "#d1c9b8",
-            mapUrl: "/models/ART-DC/textures/Image_1.png",
-            normalMapUrl: "/models/ART-DC/textures/Image_0.jpg",
+            mapUrl:
+              "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/ART-DC/textures/Image_1.png",
+            normalMapUrl:
+              "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/ART-DC/textures/Image_0.jpg",
           },
           {
             name: "Dark Rope",
             color: "#5f584e",
-            mapUrl: "/models/ART-DC/textures/Image_1.png",
-            normalMapUrl: "/models/ART-DC/textures/Image_0.jpg",
+            mapUrl:
+              "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/ART-DC/textures/Image_1.png",
+            normalMapUrl:
+              "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/ART-DC/textures/Image_0.jpg",
           },
         ],
       },
@@ -166,7 +224,8 @@ export const products = [
         property: "wood",
         options: finishColors.map((f) => ({
           ...f,
-          mapUrl: "/models/ART-DC/textures/Image_2.jpg",
+          mapUrl:
+            "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/ART-DC/textures/Image_2.jpg",
         })),
       },
       {
@@ -182,7 +241,8 @@ export const products = [
   {
     id: "vento-dining-chair-alu",
     name: "Vento Dining Chair (Aluminum)",
-    modelUrl: "/models/VENTO-DC-ALU/vento dc alu.gltf",
+    modelUrl:
+      "https://storage.googleapis.com/pimassest1/3dconfigurator/public/models/VENTO-DC-ALU/vento%20dc%20alu.gltf",
     meshMapping: {
       cushion: [{ name: "cushion" }],
       frame: [{ name: "Object121" }],
@@ -200,6 +260,7 @@ export const products = [
         options: [
           { name: "Black Aluminum", color: "#222222" },
           { name: "White Aluminum", color: "#f0f0f0" },
+          { name: "Red", color: "#410404" },
         ],
       },
       {
@@ -213,4 +274,3 @@ export const products = [
     ],
   },
 ];
-

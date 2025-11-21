@@ -26,6 +26,7 @@ function App() {
                     <li><a href="/product/brie-sectional">Sectional Chair (New)</a></li>
                     <li><a href="/product/artisan-dining-chair">Artisan Dining Chair (New)</a></li>
                     <li><a href="/product/vento-dining-chair-alu">Vento Dining Chair (Alu)</a></li>
+
                 </ul>
                 <hr />
                 <h2>Old Static Components</h2>

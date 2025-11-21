@@ -6,17 +6,19 @@ const useProductStore = create((set) => ({
   customization: {},
 
   // Scene and Lighting
-  environmentUrl: '/hdri/indoor/unfinished_office_4k.hdr',
+  environmentUrl: 'https://storage.googleapis.com/pimassest1/3dconfigurator/public/hdri/outdoor/pond_bridge_night_4k.hdr',
   showBackground: true,
   isAutoRotating: true,
-  shadowOpacity: 1,
-  shadowBlur: 2,
   uiVisible: true,
+  shadowOpacity: 0,
+  shadowBlur: 0,
+  showStats: false,
 
   // Post-processing
   brightness: 0.0,
   contrast: 0.0,
   saturation: 0.0,
+  bloomIntensity: 0.3,
 
   // --- ACTIONS ---
   setProduct: (product) => {
@@ -44,11 +46,13 @@ const useProductStore = create((set) => ({
   setShadowOpacity: (opacity) => set({ shadowOpacity: opacity }),
   setShadowBlur: (blur) => set({ shadowBlur: blur }),
   toggleUi: () => set((state) => ({ uiVisible: !state.uiVisible })),
+  toggleStats: () => set((state) => ({ showStats: !state.showStats })),
 
   // Post-processing setters
   setBrightness: (value) => set({ brightness: value }),
   setContrast: (value) => set({ contrast: value }),
   setSaturation: (value) => set({ saturation: value }),
+  setBloomIntensity: (intensity) => set({ bloomIntensity: intensity }),
 }));
 
 export default useProductStore;
